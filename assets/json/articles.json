@@ -1,0 +1,242 @@
+[
+  {
+    "title": "Constant-depth quantum imaginary time evolution ansatz using dynamic fan-out circuits",
+    "year": 2026,
+    "authors": "Albert Lund, Erika Magnusson, Werner Dobrautz, Laura García-Álvarez",
+    "venue": "Phys. Rev. Res.",
+    "doi": "10.1103/xgpc-7hh9",
+    "url": "https://doi.org/10.1103/xgpc-7hh9",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1103/xgpc-7hh9"
+  },
+  {
+    "title": "Towards sustainable exploration of chemical spaces with machine learning",
+    "year": 2026,
+    "authors": "Leonardo Medrano Sandonas, David Balcells, Tom Barnowsky, Anton S. Bochkarev, Jacqueline M. Cole, Volker L. Deringer, Werner Dobrautz, Adrian Ehrenhofer, Thorben Frank, Pascal Friederich, Rico Friedrich, Janine George, Luca M. Ghiringhelli, Alejandra Hinostroza Caldas, Veronika Jurásková, Hannes Kneiding, Yury V. Lysogorskiy, Johannes T. Margraf, Hanna Türk, O. Anatole von Lilienfield, Milica Todorović, Alexandre Tkatchenko, Mariana Rossi, Gianaurelio Cuniberti",
+    "venue": "Digit. Discov.",
+    "doi": "10.1039/d6dd00157b",
+    "url": "https://doi.org/10.1039/d6dd00157b",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1039/d6dd00157b"
+  },
+  {
+    "title": "Quantum Computing in Spin-Adapted Representations for Efficient Simulations of Spin Systems",
+    "year": 2025,
+    "authors": "Anthony Gandon, Alberto Baiardi, Max Rossmannek, Werner Dobrautz, Ivano Tavernelli",
+    "venue": "PRX Quantum",
+    "doi": "10.1103/dbnd-sl4j",
+    "url": "https://doi.org/10.1103/dbnd-sl4j",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1103/dbnd-sl4j"
+  },
+  {
+    "title": "Multireference error mitigation for quantum computation of chemistry",
+    "year": 2025,
+    "authors": "Hang Zou, Erika Magnusson, Hampus Brunander, Werner Dobrautz, Martin Rahm",
+    "venue": "Digit. Discov.",
+    "doi": "10.1039/d5dd00202h",
+    "url": "https://doi.org/10.1039/d5dd00202h",
+    "type": "journal",
+    "pdf": "https://pubs.rsc.org/en/content/articlepdf/2025/dd/d5dd00202h"
+  },
+  {
+    "title": "Towards efficient quantum computing for quantum chemistry: reducing circuit complexity with transcorrelated and adaptive ansatz techniques",
+    "year": 2024,
+    "authors": "Erika Magnusson, Aaron Fitzpatrick, Stefan Knecht, Martin Rahm, Werner Dobrautz",
+    "venue": "Faraday Discuss.",
+    "doi": "10.1039/d4fd00039k",
+    "url": "https://doi.org/10.1039/d4fd00039k",
+    "type": "journal",
+    "pdf": "https://pubs.rsc.org/en/content/articlepdf/2024/fd/d4fd00039k"
+  },
+  {
+    "title": "Toward Real Chemical Accuracy on Current Quantum Hardware Through the Transcorrelated Method",
+    "year": 2024,
+    "authors": "Werner Dobrautz, Igor O. Sokolov, Ke Liao, Pablo López Ríos, Martin Rahm, Ali Alavi, Ivano Tavernelli",
+    "venue": "J. Chem. Theory Comput.",
+    "doi": "10.1021/acs.jctc.4c00070",
+    "url": "https://doi.org/10.1021/acs.jctc.4c00070",
+    "type": "journal",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.4c00070"
+  },
+  {
+    "title": "Optimizing Variational Quantum Algorithms with qBang: Efficiently Interweaving Metric and Momentum to Navigate Flat Energy Landscapes",
+    "year": 2024,
+    "authors": "David Fitzek, Robert Jonsson, Werner Dobrautz, Christian Schäfer",
+    "venue": "Quantum",
+    "doi": "10.22331/q-2024-04-09-1313",
+    "url": "https://doi.org/10.22331/q-2024-04-09-1313",
+    "type": "journal",
+    "pdf": "https://quantum-journal.org/papers/q-2024-04-09-1313/pdf/"
+  },
+  {
+    "title": "The electron density: a fidelity witness for quantum computation",
+    "year": 2024,
+    "authors": "Mårten Skogh, Werner Dobrautz, Phalgun Lolur, Christopher W. Warren, Janka Biznárová, Amr Osman, Giovanna Tancredi, Jonas Bylander, Martin Rahm",
+    "venue": "Chem. Sci.",
+    "doi": "10.1039/d3sc05269a",
+    "url": "https://doi.org/10.1039/d3sc05269a",
+    "type": "journal",
+    "pdf": "https://pubs.rsc.org/en/content/articlepdf/2024/sc/d3sc05269a"
+  },
+  {
+    "title": "Orders of magnitude increased accuracy for quantum many-body problems on quantum computers via an exact transcorrelated method",
+    "year": 2023,
+    "authors": "Igor O. Sokolov, Werner Dobrautz, Hongjun Luo, Ali Alavi, Ivano Tavernelli",
+    "venue": "Phys. Rev. Res.",
+    "doi": "10.1103/physrevresearch.5.023174",
+    "url": "https://doi.org/10.1103/physrevresearch.5.023174",
+    "type": "journal",
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevResearch.5.023174"
+  },
+  {
+    "title": "Optimizing Jastrow factors for the transcorrelated method",
+    "year": 2023,
+    "authors": "J. Philip Haupt, Seyed Mohammadreza Hosseini, Pablo López Ríos, Werner Dobrautz, Aron J. Cohen, Ali Alavi",
+    "venue": "J. Chem. Phys.",
+    "doi": "10.1063/5.0147877",
+    "url": "https://doi.org/10.1063/5.0147877",
+    "type": "journal",
+    "pdf": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0147877/17979803/224105_1_5.0147877.pdf"
+  },
+  {
+    "title": "The OpenMolcas Web: A Community-Driven Approach to Advancing Computational Chemistry",
+    "year": 2023,
+    "authors": "Giovanni Li Manni, Ignacio Fdez. Galván, Ali Alavi, Flavia Aleotti, Francesco Aquilante, Jochen Autschbach, Davide Avagliano, Alberto Baiardi, Jie J. Bao, Stefano Battaglia, Letitia Birnoschi, Alejandro Blanco-González, Sergey I. Bokarev, Ria Broer, Roberto Cacciari, Paul B. Calio, Rebecca K. Carlson, Rafael Carvalho Couto, Luis Cerdán, Liviu F. Chibotaru, Nicholas F. Chilton, Jonathan R. Church, Irene Conti, Sonia Coriani, Juliana Cuéllar-Zuquin, Razan E. Daoud, Nike Dattani, Piero Decleva, Coen de Graaf, Mickaël G. Delcey, Luca De Vico, Werner Dobrautz, Sijia S. Dong, Rulin Feng, Nicolas Ferré, Michael J. Filatov, Laura Gagliardi, Marco Garavelli, Leticia González, Yafu Guan, Meiyuan Guo, Matthew R. Hennefarth, Matthew R. Hermes, Chad E. Hoyer, Miquel Huix‐Rotllant, Vishal Kumar Jaiswal, Andy Kaiser, Danil S. Kaliakin, Marjan Khamesian, Daniel S. King, Vladislav Kochetov, Marek Krośnicki, Arpit Arun Kumaar, Ernst Dennis Larsson, Susi Lehtola, Marie-Bernadette Lepetit, Hans Lischka, Pablo López Ríos, Marcus Lundberg, Dongxia Ma, Sebastian Mai, Philipp Marquetand, Isabella C. D. Merritt, Francesco Montorsi, Maximilian Mörchen, Artur Nenov, Nguyen Vu Ha Anh, Yoshio Nishimoto, Meagan S. Oakley, Massimo Olivucci, Markus Oppel, Daniele Padula, Riddhish Pandharkar, Quan Manh Phung, Felix Plasser, Gerardo Raggi, Elisa Rebolini, Markus Reiher, Ivan Rivalta, Daniel Roca‐Sanjuán, Thies Romig, Arta Anushirwan Safari, Aitor Sánchez-Mansilla, Andrew M. Sand, Igor Schapiro, Thais R. Scott, Javier Segarra‐Martí, Francesco Segatta, Dumitru‐Claudiu Sergentu, Prachi Sharma, Ron L. Shepard, Yinan Shu, Jakob K. Staab, Tjerk P. Straatsma, Lasse Kragh Sørensen, Bruno Nunes Cabral Tenorio, Donald G. Truhlar, Liviu Ungur, Morgane Vacher, Valera Veryazov",
+    "venue": "J. Chem. Theory Comput.",
+    "doi": "10.1021/acs.jctc.3c00182",
+    "url": "https://doi.org/10.1021/acs.jctc.3c00182",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1021/acs.jctc.3c00182"
+  },
+  {
+    "title": "Ferromagnetic domains in the large-U Hubbard model with a few holes: A full configuration interaction quantum Monte Carlo study",
+    "year": 2023,
+    "authors": "Su-Jun Yun, Werner Dobrautz, Hongjun Luo, Vamshi M. Katukuri, Niklas Liebermann, Ali Alavi",
+    "venue": "Phys. Rev. B",
+    "doi": "10.1103/physrevb.107.064405",
+    "url": "https://doi.org/10.1103/physrevb.107.064405",
+    "type": "journal",
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.107.064405"
+  },
+  {
+    "title": "Reference-State Error Mitigation: A Strategy for High Accuracy Quantum Computation of Chemistry",
+    "year": 2023,
+    "authors": "Phalgun Lolur, Mårten Skogh, Werner Dobrautz, Christopher W. Warren, Janka Biznárová, Amr Osman, Giovanna Tancredi, Goran P. Wendin, Jonas Bylander, Martin Rahm",
+    "venue": "J. Chem. Theory Comput.",
+    "doi": "10.1021/acs.jctc.2c00807",
+    "url": "https://doi.org/10.1021/acs.jctc.2c00807",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1021/acs.jctc.2c00807"
+  },
+  {
+    "title": "Performance of a one-parameter correlation factor for transcorrelation: Study on a series of second row atomic and molecular systems",
+    "year": 2022,
+    "authors": "Werner Dobrautz, Aron J. Cohen, Ali Alavi, Emmanuel Giner",
+    "venue": "J. Chem. Phys.",
+    "doi": "10.1063/5.0088981",
+    "url": "https://doi.org/10.1063/5.0088981",
+    "type": "journal",
+    "pdf": "https://arxiv.org/pdf/2202.10443"
+  },
+  {
+    "title": "Combined unitary and symmetric group approach applied to low-dimensional Heisenberg spin systems",
+    "year": 2022,
+    "authors": "Werner Dobrautz, Vamshi M. Katukuri, Nikolay A. Bogdanov, Daniel Kats, Giovanni Li Manni, Ali Alavi",
+    "venue": "Phys. Rev. B",
+    "doi": "10.1103/physrevb.105.195123",
+    "url": "https://doi.org/10.1103/physrevb.105.195123",
+    "type": "journal",
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.105.195123"
+  },
+  {
+    "title": "Benchmark study of Nagaoka ferromagnetism by spin-adapted full configuration interaction quantum Monte Carlo",
+    "year": 2021,
+    "authors": "Sujun Yun, Werner Dobrautz, Hongjun Luo, Ali Alavi",
+    "venue": "Phys. Rev. B",
+    "doi": "10.1103/physrevb.104.235102",
+    "url": "https://doi.org/10.1103/physrevb.104.235102",
+    "type": "journal",
+    "pdf": "https://arxiv.org/pdf/2105.06802"
+  },
+  {
+    "title": "Spin-Pure Stochastic-CASSCF via GUGA-FCIQMC Applied to Iron–Sulfur Clusters",
+    "year": 2021,
+    "authors": "Werner Dobrautz, Oskar Weser, Nikolay A. Bogdanov, Ali Alavi, Giovanni Li Manni",
+    "venue": "J. Chem. Theory Comput.",
+    "doi": "10.1021/acs.jctc.1c00589",
+    "url": "https://doi.org/10.1021/acs.jctc.1c00589",
+    "type": "journal",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.1c00589"
+  },
+  {
+    "title": "Resolution of Low-Energy States in Spin-Exchange Transition-Metal Clusters: Case Study of Singlet States in [Fe(III) 4 S 4] Cubanes",
+    "year": 2021,
+    "authors": "Giovanni Li Manni, Werner Dobrautz, Nikolay A. Bogdanov, Kai Guther, Ali Alavi",
+    "venue": "J. Phys. Chem. A",
+    "doi": "10.1021/acs.jpca.1c00397",
+    "url": "https://doi.org/10.1021/acs.jpca.1c00397",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1021/acs.jpca.1c00397"
+  },
+  {
+    "title": "NECI: N-Electron Configuration Interaction with an emphasis on state-of-the-art stochastic methods",
+    "year": 2020,
+    "authors": "Kai Guther, Robert J. Anderson, Nick S. Blunt, Nikolay A. Bogdanov, Deidre M. Cleland, Nike Dattani, Werner Dobrautz, Khaldoon Ghanem, Péter Jeszenszki, Niklas Liebermann, Giovanni Li Manni, Alexander Y. Lozovoi, Hongjun Luo, Dongxia Ma, Florian Merz, Catherine Overy, Markus Rampp, Pradipta Kumar Samanta, Lauretta R. Schwarz, James J. Shepherd, Simon D. Smart, Eugenio Vitale, Oskar Weser, George H. Booth, Ali Alavi",
+    "venue": "J. Chem. Phys.",
+    "doi": "10.1063/5.0005754",
+    "url": "https://doi.org/10.1063/5.0005754",
+    "type": "journal",
+    "pdf": "https://doi.org/10.1063/5.0005754"
+  },
+  {
+    "title": "Compression of Spin-Adapted Multiconfigurational Wave Functions in Exchange-Coupled Polynuclear Spin Systems",
+    "year": 2020,
+    "authors": "Giovanni Li Manni, Werner Dobrautz, Ali Alavi",
+    "venue": "J. Chem. Theory Comput.",
+    "doi": "10.1021/acs.jctc.9b01013",
+    "url": "https://doi.org/10.1021/acs.jctc.9b01013",
+    "type": "journal",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.9b01013"
+  },
+  {
+    "title": "Efficient formulation of full configuration interaction quantum Monte Carlo in a spin eigenbasis via the graphical unitary group approach",
+    "year": 2019,
+    "authors": "Werner Dobrautz, Simon D. Smart, Ali Alavi",
+    "venue": "J. Chem. Phys.",
+    "doi": "10.1063/1.5108908",
+    "url": "https://doi.org/10.1063/1.5108908",
+    "type": "journal",
+    "pdf": "https://arxiv.org/pdf/1905.01346"
+  },
+  {
+    "title": "Similarity transformation of the electronic Schrödinger equation via Jastrow factorization",
+    "year": 2019,
+    "authors": "Aron J. Cohen, Hongjun Luo, Kai Guther, Werner Dobrautz, David P. Tew, Ali Alavi",
+    "venue": "J. Chem. Phys.",
+    "doi": "10.1063/1.5116024",
+    "url": "https://doi.org/10.1063/1.5116024",
+    "type": "journal",
+    "pdf": "https://ora.ox.ac.uk/objects/uuid:8c95fd62-5840-48f2-b1f0-e32f8580dc19/files/r1831ck10w"
+  },
+  {
+    "title": "Compact numerical solutions to the two-dimensional repulsive Hubbard model obtained via nonunitary similarity transformations",
+    "year": 2019,
+    "authors": "Werner Dobrautz, Hongjun Luo, Ali Alavi",
+    "venue": "Phys. Rev. B",
+    "doi": "10.1103/physrevb.99.075119",
+    "url": "https://doi.org/10.1103/physrevb.99.075119",
+    "type": "journal",
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.99.075119"
+  },
+  {
+    "title": "Time Propagation and Spectroscopy of Fermionic Systems Using a Stochastic Technique",
+    "year": 2018,
+    "authors": "Kai Guther, Werner Dobrautz, O. Gunnarsson, Ali Alavi",
+    "venue": "Phys. Rev. Lett.",
+    "doi": "10.1103/physrevlett.121.056401",
+    "url": "https://doi.org/10.1103/physrevlett.121.056401",
+    "type": "journal",
+    "pdf": "https://arxiv.org/pdf/1709.00218"
+  }
+]
