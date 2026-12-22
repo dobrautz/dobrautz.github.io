@@ -15,5 +15,5 @@ Untermarkt 20,<br>
 
 Contact: <br>
 
-E-Mail: werner.dobrautz@gmail.com  
+E-Mail: w.dobrautz@hzdr.de  
 </p>

@@ -34,4 +34,4 @@ I acquired extensive conventional algorithm design and development expertise as 
 
 Read more about our group's research <a href='/projects/'>here</a> and if you are interested in joining us have a look at our current <a href='/jobs/'>PhD and PostDoc openings!</a>
 
-We welcome inquiries from potential new group members and collaborators! Feel free to <a href="mailto:werner.dobrautz@gmail.com">contact us</a>! Prospective PhD students and Postdoctoral researchers can explore current and future opportunities <a href='/jobs/'>here</a>.
+We welcome inquiries from potential new group members and collaborators! Feel free to <a href="mailto:w.dobrautz@hzdr.de">contact us</a>! Prospective PhD students and Postdoctoral researchers can explore current and future opportunities <a href='/jobs/'>here</a>.
