@@ -147,12 +147,12 @@
   contents:
     - year: 2026
       items:
-        - 'Computing time at NHR@PC2, Paderborn Center for Parallel Computing (2026-2029): 22M CPU core-hours and 20k GPU-hours per year'
+        - 'Computing time grant at NHR@PC2, Paderborn Center for Parallel Computing (2026-2029)'
     - year: 2025
       items:
         - "Helmholtz Quantum Use Case Challenge -- <a href='https://qflow.hzdr.de/'>qFLOW</a> (coordinator)"
         - 'Helmholtz Quantum Use Case Challenge -- QT-Batt (co-PI)'
-        - 'Computing time at ZIH, TU Dresden (2025-2028): 650k CPU core-hours and 60k GPU-hours per year'
+        - 'Computing time grant at ZIH, TU Dresden (2025-2028)'
     - year: 2024
       items:
         - "BMFTR Quantum Futur Junior Research Group -- <a href='https://www.quantensysteme.info/projektatlas/projekte/q/qhpc-green'>qHPC-GREEN</a>"
