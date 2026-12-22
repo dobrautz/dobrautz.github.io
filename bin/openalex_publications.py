@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
 """Build the publication lists for the CASUS website from OpenAlex.
 
-Writes files in the format the CASUS website plugin reads (the same format as
-https://github.com/acangi/acangi.github.io/tree/main/_data):
+Writes one list, assets/json/publications.json, in the entry format the CASUS
+website plugin reads (as in https://github.com/acangi/acangi.github.io/tree/main/_data):
 
-    assets/json/publications.json  everything in one list (type marks preprints)
-    assets/json/articles.json      journal articles only
-    assets/json/preprints.json     preprints without a published journal version
+    {"title", "year", "authors", "venue", "doi", "url", "type", "pdf"}
 
-Each entry: {"title", "year", "authors", "venue", "doi", "url", "type", "pdf"},
-with type "journal" or "preprint", newest first.
+newest first. "type" is "journal" or "preprint"; "preprint" marks the entries
+the CASUS page shows with a "Preprint" badge.
 
 Policy: the lists hold journal articles and preprints that have not been
 published in a journal yet. Everything else OpenAlex links to the author
@@ -56,8 +54,6 @@ VENUE_OVERRIDES = {
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "assets" / "json"
-ARTICLES_FILE = OUT_DIR / "articles.json"
-PREPRINTS_FILE = OUT_DIR / "preprints.json"
 PUBLICATIONS_FILE = OUT_DIR / "publications.json"
 BIB_FILE = ROOT / "_bibliography" / "papers.bib"
 
@@ -278,19 +274,14 @@ def main():
         pathlib.Path(report).write_text(text, encoding="utf-8")
     if dry:
         return
-    old = 0
-    for f in (ARTICLES_FILE, PREPRINTS_FILE):
-        if f.exists():
-            old += len(json.loads(f.read_text(encoding="utf-8")))
+    old = len(json.loads(PUBLICATIONS_FILE.read_text(encoding="utf-8"))) if PUBLICATIONS_FILE.exists() else 0
     new = len(articles) + len(preprints)
     if old and new < MIN_KEEP_FRACTION * old and os.getenv("FORCE") != "1":
-        sys.exit(f"Refusing to shrink the lists from {old} to {new} entries (set FORCE=1 to allow)")
+        sys.exit(f"Refusing to shrink the list from {old} to {new} entries (set FORCE=1 to allow)")
     combined = sorted(articles + preprints, key=lambda e: (e["year"] or 0, e["_date"], e["title"]), reverse=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for f, data in ((PUBLICATIONS_FILE, public(combined)), (ARTICLES_FILE, public(articles)),
-                    (PREPRINTS_FILE, public(preprints))):
-        f.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"wrote {f.relative_to(ROOT)}")
+    PUBLICATIONS_FILE.write_text(json.dumps(public(combined), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {PUBLICATIONS_FILE.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
