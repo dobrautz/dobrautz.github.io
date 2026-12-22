@@ -1,0 +1,37 @@
+name: Monthly website check
+
+# Opens a reminder issue on the first of each month (assigned to the owner,
+# so GitHub sends an e-mail), unless last month's reminder is still open.
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open the reminder issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          open=$(gh issue list --state open --search 'in:title "Monthly website check"' --json number --jq 'length')
+          if [ "$open" != "0" ]; then
+            echo "A website check issue is still open"
+            exit 0
+          fi
+          cat > body.md <<'BODY'
+          Time to bring the website up to date.
+
+          - [ ] Run `/update-site` in Claude Code on the Mac (group, talks, CV, news, publications)
+          - [ ] Add news from recent LinkedIn posts: paste them into Claude, or use a LinkedIn data export
+          - [ ] Check which papers are featured on the home page
+
+          Close this issue when done.
+          BODY
+          gh issue create --title "Monthly website check ($(date +%Y-%m))" --body-file body.md \
+            --assignee "${{ github.repository_owner }}"

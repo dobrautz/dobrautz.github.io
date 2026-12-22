@@ -2,6 +2,8 @@ name: Update publications (OpenAlex)
 
 # Rebuilds assets/json/articles.json and assets/json/preprints.json from
 # OpenAlex (read by the CASUS website) and redeploys the site if they changed.
+# Also keeps one GitHub issue listing papers that OpenAlex knows but the
+# Publications page does not (and preprints published since), closed when none.
 on:
   schedule:
     - cron: "17 3 * * *" # daily at 03:17 UTC
@@ -10,6 +12,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 
 jobs:
   update-publications:
@@ -26,7 +29,7 @@ jobs:
       - name: Build publication lists from OpenAlex
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python bin/openalex_publications.py
+        run: python bin/openalex_publications.py --report "$RUNNER_TEMP/new-publications.md"
 
       - name: Commit, push and redeploy if changed
         env:
@@ -43,3 +46,21 @@ jobs:
           git push
           # Pushes made with GITHUB_TOKEN do not start other workflows; start the deploy explicitly.
           gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"
+
+      - name: Report papers missing from the Publications page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: New publications to add to the website
+        run: |
+          number=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title \
+                   --jq 'map(select(.title == $ENV.TITLE)) | .[0].number // empty')
+          if [ -s "$RUNNER_TEMP/new-publications.md" ]; then
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file "$RUNNER_TEMP/new-publications.md"
+            else
+              gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/new-publications.md" \
+                --assignee "${{ github.repository_owner }}"
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "The Publications page now lists all papers from OpenAlex."
+          fi

@@ -18,20 +18,22 @@ social: true  # includes social icons at the bottom of the page
 
 <h3>Research</h3>
 
-Since December 2024, I am a DRESDEN-concept research group leader jointly appointed at the Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI) in Dresden and the Center for Advanced Systems Understanding (CASUS) in Görlitz. In my current role, I am building the <b>AI 4 Quantum</b> research group that focuses on developing a synergistic HPC+QC approach aided by novel artificial intelligence/deep machine learning methods to enable the computational study of complex quantum systems relevant to the green energy transition. 
-Additionally, my current research focuses on developing innovative quantum Monte Carlo methods and novel quantum computing algorithms to enable realistic electronic structure calculations for strongly correlated electron problems on high-performance computing hardware and near-term quantum computing devices. 
+Since December 2024, I lead the <a href='/group/'><b>AI 4 Quantum</b></a> group as a DRESDEN-concept research group leader, jointly appointed at the Center for Advanced Systems Understanding (CASUS) at HZDR in Görlitz and the Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI) at TU Dresden. Our group of eight PhD students and two postdocs combines high-performance computing, quantum computing and machine learning to enable accurate simulations of strongly correlated quantum systems, for example those relevant to the green energy transition.
+We develop quantum Monte Carlo methods, neural quantum states and quantum algorithms for strongly correlated electrons in molecules, materials and lattice models, for current and future high-performance and quantum computers.
+
+Our research is funded by the BMFTR Quantum Futur junior research group <a href='/projects/qhpc/'>qHPC-GREEN</a>, a Helmholtz Investigator Group, and the Helmholtz Quantum Use Case projects <a href='/projects/qflow/'>qFLOW</a>, which I coordinate, and <a href='/projects/qt-batt/'>QT-Batt</a>.
 
 <h3>Background</h3> 
 
-I studied technical physics at Graz University of Technology, specializing in computational solid-state physics. I obtained my PhD in computational quantum chemistry at the Max Planck Institute for Solid State Research and the University of Stuttgart in 2019. My research during my PhD focused on developing innovative quantum Monte Carlo methods in a high-performance computing (HPC) setting to solve strongly correlated electron problems. From 2021 until the end of 2024, I was a Marie Skłodowska-Curie Postdoctoral Fellow at Chalmers University of Technology in Gothenburg, Sweden. My research at Chalmers University and the Wallenberg Centre for Quantum Technologies (WACQT) focused on developing novel quantum computing algorithms to enable realistic electronic structure calculations on current and near-term quantum computing (QC) devices.
+I studied technical physics at Graz University of Technology, specializing in computational solid-state physics. I obtained my PhD in computational quantum chemistry at the Max Planck Institute for Solid State Research and the University of Stuttgart in 2019. My research during my PhD focused on developing innovative quantum Monte Carlo methods in a high-performance computing (HPC) setting to solve strongly correlated electron problems. From 2021 until the end of 2024, I was a postdoc and, from 2022, a Marie Skłodowska-Curie Postdoctoral Fellow at Chalmers University of Technology in Gothenburg, Sweden. My research at Chalmers University and the Wallenberg Centre for Quantum Technologies (WACQT) focused on developing novel quantum computing algorithms to enable realistic electronic structure calculations on current and near-term quantum computing (QC) devices.
 
 
 I have a strong knowledge of various modern theoretical and computational quantum chemistry and physics methods. 
-I acquired extensive conventional algorithm design and development expertise as the main developer of the publicly available full configuration interaction quantum Monte Carlo (FCIQMC) code <a href='https://github.com/ghb24/NECI_STABLE'>NECI</a> during my Ph.D., as well as and quantum computing expertise during my PostDoc at WACQT. 
+I acquired extensive conventional algorithm design and development expertise as the main developer of the publicly available full configuration interaction quantum Monte Carlo (FCIQMC) code <a href='https://github.com/ghb24/NECI_STABLE'>NECI</a> during my Ph.D., as well as quantum computing expertise during my PostDoc at WACQT. 
 
 
 <h3>Information</h3>
 
-Read more about our group's research <a href='/projects/'>here</a> and if you are interested in joining us have a look at our current <a href='/jobs/'>PhD and PostDoc openings!</a>
+Read more about our group's research <a href='/projects/'>here</a>. Open PhD and postdoc positions are announced on our <a href='/jobs/'>jobs page</a>, and we are happy to support applications for competitive postdoctoral fellowships.
 
-We welcome inquiries from potential new group members and collaborators! Feel free to <a href="mailto:w.dobrautz@hzdr.de">contact us</a>! Prospective PhD students and Postdoctoral researchers can explore current and future opportunities <a href='/jobs/'>here</a>.
+We welcome inquiries from potential new group members and collaborators! Feel free to <a href="mailto:w.dobrautz@hzdr.de">contact us</a>!

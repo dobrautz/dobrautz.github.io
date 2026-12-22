@@ -18,6 +18,10 @@ published in a journal yet. Everything else OpenAlex links to the author
 Runs with the Python standard library only:
     python3 bin/openalex_publications.py            # write the files
     python3 bin/openalex_publications.py --dry-run  # only report
+    python3 bin/openalex_publications.py --report new.md
+        # also write a Markdown list of papers that OpenAlex has but the
+        # website's Publications page (_bibliography/papers.bib) does not,
+        # and of listed preprints that have been published since
 The GitHub workflow .github/workflows/update-publications.yml runs it daily.
 """
 import html
@@ -27,6 +31,7 @@ import pathlib
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 
@@ -52,6 +57,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "assets" / "json"
 ARTICLES_FILE = OUT_DIR / "articles.json"
 PREPRINTS_FILE = OUT_DIR / "preprints.json"
+BIB_FILE = ROOT / "_bibliography" / "papers.bib"
 
 API = "https://api.openalex.org"
 USER_AGENT = "dobrautz.github.io publication list (https://github.com/dobrautz/dobrautz.github.io)"
@@ -109,7 +115,9 @@ def clean_title(t):
 
 
 def norm(t):
-    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+    t = unicodedata.normalize("NFKD", t or "")
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", t.lower())
 
 
 def venue_name(source, abbr):
@@ -165,7 +173,7 @@ def build():
         journal_loc = next((loc for loc in w.get("locations") or []
                             if (loc.get("source") or {}).get("type") == "journal"), None)
         entry = {"title": title, "year": w.get("publication_year"), "authors": authors,
-                 "_date": w.get("publication_date") or ""}
+                 "_date": w.get("publication_date") or "", "_arxiv": arxiv_id(w)}
         if w.get("type") in ("article", "review", "letter") and journal_loc and not doi.lower().startswith("10.48550/"):
             pdf = (w.get("best_oa_location") or {}).get("pdf_url") or f"https://doi.org/{doi}"
             articles.append(dict(entry, venue=venue_name(journal_loc["source"], abbr), doi=doi,
@@ -189,18 +197,83 @@ def build():
 
     def finish(lst):
         lst.sort(key=lambda e: (e["year"] or 0, e["_date"], e["title"]), reverse=True)
-        for e in lst:
-            del e["_date"]
         return lst
     return finish(articles), finish(preprints), skipped
 
 
+def public(entries):
+    return [{k: v for k, v in e.items() if not k.startswith("_")} for e in entries]
+
+
+def load_bib(path):
+    """DOIs, arXiv IDs and titles of the entries on the Publications page."""
+    entries = []
+    for m in re.finditer(r"@(\w+)\s*\{\s*([^,\s]+)\s*,(.*?)\n\}", path.read_text(encoding="utf-8"), re.S):
+        kind, key, body = m.group(1).lower(), m.group(2), m.group(3)
+        title = re.search(r"^\s*title\s*=\s*\{(.*)\},?\s*$", body, re.M)
+        entries.append({
+            "key": key,
+            "preprint": kind in ("misc", "unpublished", "online"),
+            "dois": {d.lower().rstrip(".") for d in re.findall(r"10\.\d{4,9}/[^\s,}\"']+", body)},
+            "arxiv": set(re.findall(r"\b\d{4}\.\d{4,5}\b", " ".join(re.findall(r"(?:arxiv|eprint)\s*=\s*\{([^}]*)\}", body)))),
+            "title": norm(title.group(1)) if title else "",
+        })
+    return entries
+
+
+def check_site(articles, preprints, bib_path=BIB_FILE):
+    """Papers missing from the website, and listed preprints that are now published."""
+    bib = load_bib(bib_path)
+
+    def find(e):
+        doi, ax, ti = e.get("doi", "").lower(), e.get("_arxiv"), norm(e["title"])
+        for b in bib:
+            if doi and doi in b["dois"]:
+                return b, "doi"
+        for b in bib:
+            if (ax and ax in b["arxiv"]) or (ti and ti == b["title"]):
+                return b, "preprint"
+        return None, None
+
+    missing, published = [], []
+    for e in articles:
+        b, how = find(e)
+        if b is None:
+            missing.append(e)
+        elif how == "preprint" and b["preprint"] and e.get("doi"):
+            published.append((e, b["key"]))
+    missing += [e for e in preprints if find(e)[0] is None]
+    return missing, published
+
+
+def report_markdown(missing, published):
+    if not missing and not published:
+        return ""
+    cite = lambda e: f"**{e['title']}**, {e['authors']}. *{e['venue']}* ({e['year']}), {e['url']}"
+    out = []
+    if missing:
+        out += ["### On OpenAlex but not on the Publications page", ""] + [f"- {cite(e)}" for e in missing] + [""]
+    if published:
+        out += ["### Listed as preprints, now published", ""] + [f"- {cite(e)} (entry `{key}`)" for e, key in published] + [""]
+    out += ["Add or update these entries in `_bibliography/papers.bib`. The daily publication workflow "
+            "keeps this issue up to date and closes it once the Publications page lists everything."]
+    return "\n".join(out) + "\n"
+
+
 def main():
     dry = "--dry-run" in sys.argv
+    report = sys.argv[sys.argv.index("--report") + 1] if "--report" in sys.argv else None
     articles, preprints, skipped = build()
     print(f"{len(articles)} journal articles, {len(preprints)} preprints")
     for wid, typ, title in sorted(skipped, key=lambda s: str(s[1])):
         print(f"  left out [{typ}] {title[:90]} ({wid})")
+    missing, published = check_site(articles, preprints)
+    text = report_markdown(missing, published)
+    print(f"Publications page: {len(missing)} missing, {len(published)} preprints now published")
+    if text:
+        print(text)
+    if report:
+        pathlib.Path(report).write_text(text, encoding="utf-8")
     if dry:
         return
     old = 0
@@ -211,7 +284,7 @@ def main():
     if old and new < MIN_KEEP_FRACTION * old and os.getenv("FORCE") != "1":
         sys.exit(f"Refusing to shrink the lists from {old} to {new} entries (set FORCE=1 to allow)")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for f, data in ((ARTICLES_FILE, articles), (PREPRINTS_FILE, preprints)):
+    for f, data in ((ARTICLES_FILE, public(articles)), (PREPRINTS_FILE, public(preprints))):
         f.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"wrote {f.relative_to(ROOT)}")
 
