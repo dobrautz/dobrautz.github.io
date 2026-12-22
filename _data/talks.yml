@@ -1,117 +1,4 @@
 
-- title: Invited Seminars
-  type: time_table
-  contents:
-    - title: 'TU Dortmund & DLR Köln, Germany'
-      year: 2026
-      description:
-        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
-
-    - title: 'Modular Supercomputing and Quantum Computing Seminar, Goethe University Frankfurt, Frankfurt, Germany'
-      year: 2026
-      description:
-        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
-
-    - title: 'Quantum Computing Seminar, North Carolina State University, Raleigh, USA'
-      year: 2026
-      description:
-        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
-
-    - title: 'GDCh-Kolloquium, Paderborn University, Paderborn, Germany'
-      year: 2026
-      description:
-        - 'Beyond DFT: High-Performance Computing, Quantum Computing, and Machine Learning for Accurate Quantum Chemistry'
-
-    - title: 'QuSoft Seminar, University of Amsterdam, Amsterdam, The Netherlands'
-      year: 2025
-      description:
-        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry'
-
-    - title: 'Dresden Center for Intelligent Materials Seminar, TU Dresden, Dresden, Germany'
-      year: 2025
-      description:
-        - 'Bridging Classical, Quantum and Machine Learning: New Avenues to Studying Complex Quantum Materials'
-
-    - title: 'World of Quantum Fair, Munich, Germany'
-      year: 2025
-      description:
-        - 'Quantum-enhanced High-Performance Computing for the Green Energy Transition'
-
-    - title: 'Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI) General Assembly, Dresden, Germany'
-      year: 2025
-      description:
-        - 'Machine Learning for Quantum Simulation and Quantum Computing'
-
-    - title: 'Research Center for Quantum Physics, National Research and Innovation Agency of Indonesia'
-      year: 2025
-      description:
-        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry'
-
-    - title: 'TU Dresden, Theoretical Chemistry Seminar, Dresden, Germany'
-      year: 2025
-      description:
-        - 'High-performance and Quantum Computing for Strongly Correlated Molecular Problems'
-
-    - title: 'Quantinuum Seminar, Cambridge, UK'
-      year: 2025
-      description:
-        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ans¨atze'
-        - <a href='../assets/pdf/quantinuum-talk-2025.pdf'>Slides</a>
-
-    - title: 'CASUS Institute Talk, Görlitz, Germany'
-      year: 2025
-      description:
-        - 'High-performance and Quantum Computing for Strongly Correlated Problems'
-        - <a href='../assets/pdf/talk_casus.pdf'>Slides</a>
-
-    - title: 'CASUS Science Day 2024, Görlitz, Germany'
-      year: 2024
-      description:
-        - 'AI 4 Quantum -- Machine Learning for Quantum Simulation and Quantum Computing'
-        - <a href='../assets/pdf/casus_science_day_2024.pdf'>Slides</a>
-
-    - title: 'Fraunhofer IAO -- QuantumBW Colloquium, Stuttgart, Germany'
-      year: 2024
-      description:
-        - 'Quantum Computing Meets Quantum Chemistry: A Potential New Era of Simulation and Study' 
-        - <a href='../assets/pdf/talk_quantumBW.pdf'>Slides</a>
-        - <a href='https://www.youtube.com/watch?v=a7MsNx1GmcE'>Video</a>
-        
-    - title: Algorithmiq Ltd., Helsinki, Finland 
-      year: 2023
-      description: 
-        - Reducing necessary quantum hardware resources with explicitly correlated methods
-        - <a href='../assets/pdf/algorithmiq-talk-2023.pdf'>Slides</a>
-
-    - title: Max Planck Institute for Solid State Research, Stuttgart, Germany        
-      year: 2022
-      description: 
-        - Reducing the computational footprint on quantum hardware by a correlated wavefunction Ansatz 
-
-    - title: IBM Research Zürich, Rüschlikon, Switzerland 
-      year: 2021
-      description: 
-        -  Reducing the computational footprint on quantum hardware by a correlated wavefunction Ansatz
-        - <a href='../assets/pdf/talk_ibm.pdf'>Slides</a>
-
-    - title: Sorbonne Universités,  Laboratoire de Chimie Theorique,  Paris, France
-      year: 2020 
-      description: 
-        - Non-unitary similarity transformation of the electronic Schrödinger equation via Gutzwiller and Jastrow factorization 
-        - <a href='../assets/pdf/talk_manu.pdf'>Slides</a>
-
-    - title: King's College, Department of Physics, London, UK
-      year: 2020
-      description: 
-        - Non-unitary similarity transformation of the electronic Schrödinger equation via Gutzwiller and Jastrow factorization 
-        - <a href='../assets/pdf/talk_at_george.pdf'>Slides</a>
-
-    - title: Vienna University of Technology, Department of Physics, Vienna, Austria
-      year: 2019 
-      description: 
-        - Non-unitary similarity transformation of the electronic Schrödinger equation via Gutzwiller and Jastrow factorization 
-        - <a href='../assets/pdf/talk_andreas_st.pdf'>Slides</a>
-
 - title: Conference Talks
   type: time_table
   contents:
@@ -240,6 +127,120 @@
         - SU(2) Symmetry in FCIQMC using the Graphical Unitary Group Approach
         - <a href='../assets/pdf/dpg_presentation.pdf'>Slides</a>
       
+
+- title: Invited Seminars
+  type: time_table
+  contents:
+    - title: 'TU Dortmund & DLR Köln, Germany'
+      year: 2026
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
+
+    - title: 'Modular Supercomputing and Quantum Computing Seminar, Goethe University Frankfurt, Frankfurt, Germany'
+      year: 2026
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
+
+    - title: 'Quantum Computing Seminar, North Carolina State University, Raleigh, USA'
+      year: 2026
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
+
+    - title: 'GDCh-Kolloquium, Paderborn University, Paderborn, Germany'
+      year: 2026
+      description:
+        - 'Beyond DFT: High-Performance Computing, Quantum Computing, and Machine Learning for Accurate Quantum Chemistry'
+
+    - title: 'QuSoft Seminar, University of Amsterdam, Amsterdam, The Netherlands'
+      year: 2025
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry'
+
+    - title: 'Dresden Center for Intelligent Materials Seminar, TU Dresden, Dresden, Germany'
+      year: 2025
+      description:
+        - 'Bridging Classical, Quantum and Machine Learning: New Avenues to Studying Complex Quantum Materials'
+
+    - title: 'World of Quantum Fair, Munich, Germany'
+      year: 2025
+      description:
+        - 'Quantum-enhanced High-Performance Computing for the Green Energy Transition'
+
+    - title: 'Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI) General Assembly, Dresden, Germany'
+      year: 2025
+      description:
+        - 'Machine Learning for Quantum Simulation and Quantum Computing'
+
+    - title: 'Research Center for Quantum Physics, National Research and Innovation Agency of Indonesia'
+      year: 2025
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry'
+
+    - title: 'TU Dresden, Theoretical Chemistry Seminar, Dresden, Germany'
+      year: 2025
+      description:
+        - 'High-performance and Quantum Computing for Strongly Correlated Molecular Problems'
+
+    - title: 'Quantinuum Seminar, Cambridge, UK'
+      year: 2025
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ans¨atze'
+        - <a href='../assets/pdf/quantinuum-talk-2025.pdf'>Slides</a>
+
+    - title: 'CASUS Institute Talk, Görlitz, Germany'
+      year: 2025
+      description:
+        - 'High-performance and Quantum Computing for Strongly Correlated Problems'
+        - <a href='../assets/pdf/talk_casus.pdf'>Slides</a>
+
+    - title: 'CASUS Science Day 2024, Görlitz, Germany'
+      year: 2024
+      description:
+        - 'AI 4 Quantum -- Machine Learning for Quantum Simulation and Quantum Computing'
+        - <a href='../assets/pdf/casus_science_day_2024.pdf'>Slides</a>
+
+    - title: 'Fraunhofer IAO -- QuantumBW Colloquium, Stuttgart, Germany'
+      year: 2024
+      description:
+        - 'Quantum Computing Meets Quantum Chemistry: A Potential New Era of Simulation and Study' 
+        - <a href='../assets/pdf/talk_quantumBW.pdf'>Slides</a>
+        - <a href='https://www.youtube.com/watch?v=a7MsNx1GmcE'>Video</a>
+        
+    - title: Algorithmiq Ltd., Helsinki, Finland 
+      year: 2023
+      description: 
+        - Reducing necessary quantum hardware resources with explicitly correlated methods
+        - <a href='../assets/pdf/algorithmiq-talk-2023.pdf'>Slides</a>
+
+    - title: Max Planck Institute for Solid State Research, Stuttgart, Germany        
+      year: 2022
+      description: 
+        - Reducing the computational footprint on quantum hardware by a correlated wavefunction Ansatz 
+
+    - title: IBM Research Zürich, Rüschlikon, Switzerland 
+      year: 2021
+      description: 
+        -  Reducing the computational footprint on quantum hardware by a correlated wavefunction Ansatz
+        - <a href='../assets/pdf/talk_ibm.pdf'>Slides</a>
+
+    - title: Sorbonne Universités,  Laboratoire de Chimie Theorique,  Paris, France
+      year: 2020 
+      description: 
+        - Non-unitary similarity transformation of the electronic Schrödinger equation via Gutzwiller and Jastrow factorization 
+        - <a href='../assets/pdf/talk_manu.pdf'>Slides</a>
+
+    - title: King's College, Department of Physics, London, UK
+      year: 2020
+      description: 
+        - Non-unitary similarity transformation of the electronic Schrödinger equation via Gutzwiller and Jastrow factorization 
+        - <a href='../assets/pdf/talk_at_george.pdf'>Slides</a>
+
+    - title: Vienna University of Technology, Department of Physics, Vienna, Austria
+      year: 2019 
+      description: 
+        - Non-unitary similarity transformation of the electronic Schrödinger equation via Gutzwiller and Jastrow factorization 
+        - <a href='../assets/pdf/talk_andreas_st.pdf'>Slides</a>
+
 - title: Conference Posters
   type: time_table
   contents:
