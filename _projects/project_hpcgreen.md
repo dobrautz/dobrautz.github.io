@@ -48,3 +48,5 @@ Hosted by:
 Funded by:
 {% include figure.html path="assets/img/funded_by/funded_by.002.png" title="Hosted by" class="center img-fluid rounded z-depth-1" zoomable=true %} 
 
+
+qHPC-GREEN is funded by the German Federal Ministry of Research, Technology and Space (BMFTR) as a <a href='https://www.quantensysteme.info/projektatlas/projekte/q/qhpc-green'>Quantum Futur junior research group</a> (since January 2025).

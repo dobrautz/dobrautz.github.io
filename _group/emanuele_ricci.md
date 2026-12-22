@@ -2,7 +2,7 @@
 layout: page
 title: Emanuele Ricci
 description: PhD Candidate
-importance: 5
+importance: 6
 category: PhDs
 permalink: /group/emanuele-ricci/
 ---

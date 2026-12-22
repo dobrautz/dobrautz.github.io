@@ -2,7 +2,7 @@
 layout: page
 title: Leon Wastl
 description: PhD Candidate
-importance: 6
+importance: 8
 category: PhDs
 permalink: /group/leon-wastl/
 ---

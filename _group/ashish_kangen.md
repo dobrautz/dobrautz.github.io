@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Ashish Kangen
-description: Scientific Assistant
-importance: 1
-category: Scientific Assistants
+description: PhD Candidate
+importance: 4
+category: PhDs
 permalink: /group/ashish-kangen/
 ---
 
-Ashish Kangen is a scientific assistant in the group.
+Ashish Kangen is a PhD candidate in the group.

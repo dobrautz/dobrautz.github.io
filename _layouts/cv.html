@@ -11,23 +11,16 @@ layout: default
 
           <article>
             <div class="cv">
-              {% for entry in site.data.cv %}
-                <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
-                  <div>
-                  {% if entry.type == "list" %}
-                    {% include cv/list.html %}
-                  {% elsif entry.type == "map" %}
-                    {% include cv/map.html %}
-                  {% elsif entry.type == "nested_list" %}
-                    {% include cv/nested_list.html %}
-                  {% elsif entry.type == "time_table" %}
-                   {% include cv/time_table.html %}
-                  {% else %}
-                    {{ entry.contents }}
-                  {% endif %}
-                  </div>
-                </div>
+              {% for cv_entry in site.data.cv %}
+                {% if cv_entry.type == "talks_data" %}
+                  {% comment %} talks and posters come from _data/talks.yml, the same list as the Talks page {% endcomment %}
+                  {% for entry in site.data.talks %}
+                    {% include cv/card.html %}
+                  {% endfor %}
+                {% else %}
+                  {% assign entry = cv_entry %}
+                  {% include cv/card.html %}
+                {% endif %}
               {% endfor %}
               </div>
           </article>

@@ -24,6 +24,8 @@ Join our open-minded, supportive, and ambitious research group in Dresden and Go
   <p>We do not currently have any PostDoc openings.</p>
   {%- elsif sorted_projects.size == 0 and category == "PhD" -%}
   <p>We do not currently have any PhD openings.</p>
+  {%- elsif sorted_projects.size == 0 and category == "Master/Bachelor Theses" -%}
+  <p>We are always open to Bachelor and Master students from TU Dresden and the Zittau/Görlitz University of Applied Sciences who want to do their thesis with us. Please just reach out to me!</p>
   {%- endif -%}
   <!-- Generate cards for each project -->
   {% if page.horizontal -%}
@@ -65,7 +67,6 @@ Join our open-minded, supportive, and ambitious research group in Dresden and Go
 {%- endif -%}
 </div>
 
-We are always open for interested Bachelor and Master students from the TU Dresden and the Zittau/Görlitz University of Applied Sciences to work on their theses with us! Please just reach out to me! 
 
 <h4>
 We are also open and interested in assisting with applications for competitive postdoctoral research fellowships, like: 

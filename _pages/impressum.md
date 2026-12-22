@@ -8,8 +8,10 @@ permalink: /impressum/
 
 Werner Dobrautz <br><br>
 
-Kemigården 4,<br>
-41258 Gothenburg, Sweden, <br><br>
+CASUS – Center for Advanced Systems Understanding<br>
+Helmholtz-Zentrum Dresden-Rossendorf e.V. (HZDR)<br>
+Untermarkt 20,<br>
+02826 Görlitz, Germany <br><br>
 
 Contact: <br>
 

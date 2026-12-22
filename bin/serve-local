@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Preview the site locally at http://localhost:4000 (rebuilds and reloads the browser on save).
+# Needs Homebrew's Ruby 3.3 and ImageMagick:  brew install ruby@3.3 imagemagick
+# Extra arguments go to `jekyll serve`, e.g.  bin/serve-local --port 4001
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+bundle config set --local path vendor/bundle >/dev/null
+bundle check >/dev/null || bundle install
+exec bundle exec jekyll serve --livereload "$@"

@@ -4,7 +4,7 @@ title: Group
 permalink: /group/
 description: Dobrautz Lab
 nav: true
-display_categories: [Group Leader, PostDocs, PhDs, Scientific Assistants, Bachelor/Master students, Collaborators, Alumni]
+display_categories: [Group Leader, PostDocs, PhDs, Student Assistants, Bachelor/Master students, Alumni]
 horizontal: true
 nav_order: 1
 ---

@@ -2,6 +2,26 @@
 - title: Invited Seminars
   type: time_table
   contents:
+    - title: 'TU Dortmund & DLR Köln, Germany'
+      year: 2026
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
+
+    - title: 'Modular Supercomputing and Quantum Computing Seminar, Goethe University Frankfurt, Frankfurt, Germany'
+      year: 2026
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
+
+    - title: 'Quantum Computing Seminar, North Carolina State University, Raleigh, USA'
+      year: 2026
+      description:
+        - 'Reducing the Circuit Footprint for Noise-Resilient Quantum Chemistry via Transcorrelation and Adaptive Ansätze'
+
+    - title: 'GDCh-Kolloquium, Paderborn University, Paderborn, Germany'
+      year: 2026
+      description:
+        - 'Beyond DFT: High-Performance Computing, Quantum Computing, and Machine Learning for Accurate Quantum Chemistry'
+
     - title: 'QuSoft Seminar, University of Amsterdam, Amsterdam, The Netherlands'
       year: 2025
       description:
@@ -95,6 +115,21 @@
 - title: Conference Talks
   type: time_table
   contents:
+    - title: 'Invited Talk: CECAM Flagship Workshop "Synergies between quantum and classical computing for quantum chemistry and materials science", Lausanne, Switzerland'
+      year: 2026
+      description:
+        - 'Reducing Noise, Complexity, and Optimization Barriers in Quantum Simulations of Strongly Correlated Systems'
+
+    - title: 'Invited Talk: DPG Spring Meeting, Dresden, Germany'
+      year: 2026
+      description:
+        - 'Reducing Noise and Complexity in Quantum Simulations of Strongly Correlated Systems'
+
+    - title: 'Invited Talk: QVEST - Quo Vadis Electronic Structure Theory, Ringberg Castle, Germany'
+      year: 2026
+      description:
+        - 'Reducing Noise and Complexity in Quantum Simulations of Strongly Correlated Systems'
+
     - title: 'Invited Talk: Quantum Information Technology Norway, Simula Research Laboratory, Oslo, Norway'
       year: 2025
       description:

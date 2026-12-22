@@ -2,7 +2,7 @@
 layout: page
 title: Krishna Palaparthy
 description: PhD Candidate
-importance: 4
+importance: 5
 category: PhDs
 permalink: /group/krishna-palaparthy/
 ---
