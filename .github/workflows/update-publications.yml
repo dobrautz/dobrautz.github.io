@@ -1,9 +1,10 @@
 name: Update publications (OpenAlex)
 
-# Rebuilds assets/json/publications.json from
-# OpenAlex (read by the CASUS website) and redeploys the site if they changed.
-# Also keeps one GitHub issue listing papers that OpenAlex knows but the
-# Publications page does not (and preprints published since), closed when none.
+# Rebuilds assets/json/publications.json from OpenAlex (read by the CASUS website),
+# adds new papers to the Publications page (_bibliography/papers.bib), turns
+# preprints that have been published into journal entries, writes a news item
+# for each, and redeploys the site. Anything it cannot add by itself is listed
+# in one GitHub issue, which it closes once the Publications page is complete.
 on:
   schedule:
     - cron: "17 3 * * *" # daily at 03:17 UTC
@@ -29,7 +30,7 @@ jobs:
       - name: Build publication lists from OpenAlex
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python bin/openalex_publications.py --report "$RUNNER_TEMP/new-publications.md"
+        run: python bin/openalex_publications.py --update-site --report "$RUNNER_TEMP/new-publications.md"
 
       - name: Commit, push and redeploy if changed
         env:
@@ -37,12 +38,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/json/publications.json
+          git add assets/json/publications.json _bibliography/papers.bib _news
           if git diff --staged --quiet; then
-            echo "Publication lists unchanged"
+            echo "Publications unchanged"
             exit 0
           fi
-          git commit -m "Update publication lists from OpenAlex"
+          git commit -m "Update publications from OpenAlex"
           git push
           # Pushes made with GITHUB_TOKEN do not start other workflows; start the deploy explicitly.
           gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"
