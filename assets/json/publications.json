@@ -1,5 +1,15 @@
 [
   {
+    "title": "Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems",
+    "year": 2026,
+    "authors": "Emanuele Ricci, Werner Dobrautz",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.37285",
+    "type": "preprint",
+    "pdf": "https://arxiv.org/pdf/2612.37285"
+  },
+  {
     "title": "Constant-depth quantum imaginary time evolution ansatz using dynamic fan-out circuits",
     "year": 2026,
     "authors": "Albert Lund, Erika Magnusson, Werner Dobrautz, Laura García-Álvarez",
